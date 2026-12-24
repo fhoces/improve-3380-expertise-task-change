@@ -1,0 +1,21 @@
+Wed Dec 23 17:23:50 PST 2026
+Fixed before any task score, any distance between tasks and any regression of ours was computed.
+Seen before: every printed value; the number of tasks of file clerks after the cut; the scores of the four example words; the hours by occupation used to find the merges.
+e771cd59a7ba7e32ab22da432dad1cf4ec43d89c1f2ea1f223c37d4f2b78d2bb  out/choices.tsv
+
+Three choices changed after the first version and before any score, distance or regression: green tasks, wage of an occupation, the merges. State of the files when the choices were final:
+Wed Dec 23 17:27:58 PST 2026
+43137e72045e72677ac4c418808f6b71495a23f0423978801459dd21fd1c65e7  code/common.py
+abded6f28c935c44373ea227e8348080b8dde270db07e2e77ec649de03527973  code/embed.py
+b7e909f747af903be95a5227ce1f5b778fefc027fb7a885e311ca4f135586021  code/fetch_ngram.py
+3f8161fbd6da03e19864f320471976cb0906b7f7cbd0272e1544ff0a49c10a2b  code/run.py
+7db876e8622195732f42b30e7e0dfb3196c1d7fcd611ab26146a61c35455d702  code/score.py
+be3c2270adbfcdef977b2f605b41308dfcc80374e0e6ddda512338124b9ccb4f  code/occ2018_map.csv
+f6f3326d2598e824e3e6fd64b85456941d1363cd7f424623ec17dbf05a1b2a78  out/choices.tsv
+
+Second check, Wed Dec 23 18:00:58 PST 2026: the code dropped words the choice does not name ("etc" and one-letter words such as the x of x-ray). It now drops the listed stop words only.
+Main numbers before: 0.1068 and -0.2227. After: 0.1063 and -0.2256. No choice changed. New lines in out/checks.txt; the caliper is the same.
+08bf523036d182ed9dcf6f4e8f757897154809ab6a38a8777e7ebb2fa65a9a1f  code/common.py
+da2e8d7f7e4203b6a00873d154cb49310e7b36ebf6f00da11d27b53bc6ecda52  code/run.py
+c903b09cbd69da823c5b592d7a05fc8676529a8337e4b29b6ff307fd3550f368  code/score.py
+f6f3326d2598e824e3e6fd64b85456941d1363cd7f424623ec17dbf05a1b2a78  out/choices.tsv

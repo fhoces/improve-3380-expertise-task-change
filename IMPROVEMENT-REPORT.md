@@ -5,8 +5,8 @@
 | Study | Expertise |
 | Authors | David Autor and Neil Thompson, 2025 |
 | Version used | Journal of the European Economic Association 23(4), 1203-1271, https://doi.org/10.1093/jeea/jvaf023 |
-| Census score before | 4 of 7: code not published; wages, hours and the 1977 task texts are in the package of a companion article that shares an author |
-| Census score after | 5 of 7: the whole chain runs with free stand-ins and does not give the printed numbers; marks "our code", "public word frequencies in place of the printed guide", "our embedding model", "equal weights of 1977 job titles" |
+| Census score before | 3 of 6: code not published; wages, hours and the 1977 task texts are in the package of a companion article that shares an author |
+| Census score after | 4 of 6: the whole chain runs with free stand-ins and does not give the printed numbers; marks "our code", "public word frequencies in place of the printed guide", "our embedding model", "equal weights of 1977 job titles" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 2.60 dollars at API list prices for the second check and this repository. The first agent also worked on other studies, and its cost is not counted here |
